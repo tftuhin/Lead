@@ -10,3 +10,4 @@ __pycache__/
 linkedin_profile_photos/
 data/scrape_cache.jsonl
 data/*.log
+.vercel
