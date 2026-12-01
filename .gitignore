@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.csv
+.env*
+
+__pycache__/
+.vercel/
+.DS_Store
+# Raw / regenerable inputs (photos are copied into public/lead-photos by scripts/merge_people.py)
+linkedin_profile_photos/
+data/scrape_cache.jsonl
+data/*.log
