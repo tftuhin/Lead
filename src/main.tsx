@@ -10,9 +10,9 @@ const Profile = lazy(() => import('./Profile'));
 const BestFit = lazy(() => import('./BestFit'));
 import './style.css';
 const tabs = [
+  { id: 'best-fit', label: `Best fit · ${OUTREACH.filter(p => p.fit === 0).length.toLocaleString()}` },
   { id: 'campaign', label: `People to connect with · ${COUNTS.campaign.toLocaleString()}` },
   { id: 'founders', label: `Founder network · ${COUNTS.outreach.toLocaleString()}` },
-  { id: 'best-fit', label: `Best fit · ${OUTREACH.filter(p => p.fit === 0).length.toLocaleString()}` },
   { id: 'database', label: `Supernova database · ${COUNTS.database.toLocaleString()}` },
   { id: 'connections', label: `Barry’s connections · ${COUNTS.connections.toLocaleString()}` },
   { id: 'all', label: `All people · ${COUNTS.people.toLocaleString()}` },
